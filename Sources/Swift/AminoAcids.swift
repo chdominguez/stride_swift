@@ -2,7 +2,6 @@
 //  File.swift
 //  
 //
-//  Created by Christian Dominguez on 22/4/22.
 //
 
 import Foundation
